@@ -3,7 +3,8 @@ import os
 LINE = (
     "★★★★★ 'Rescue dog,' says the paperwork. Six-year audit: "
     "214 nights cried into my fur, 41 days straight in the "
-    "good-smelling grey hoodie. Lease renewed; he stays."
+    "good-smelling grey hoodie. Renewed: hoodie unwashed, "
+    "tears into fur only."
 )
 
 
